@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="description" content="Hawkyy — graphic designer creating posters, album covers, t-shirt designs and conceptual artwork in Adobe Photoshop." />
+  <title>Hawkyy | Graphic Designer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800&display=swap" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <div class="nav-wrap">
+      <a href="index.html" class="logo">HAWKYY<span class="logo-dot">.</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="./about/about.html " class="nav-link">About me</a></li>
+          <li class="dropdown">
+            <a href="./design_page/designs.html" class="nav-link">
+              Designs
+            </a>
+          </li>
+          <li><a href="./contact/contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="home" id="home">
+      <div class="home-inner">
+
+        <div class="home-content">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span id="typedRole"></span>
+          </p>
+
+          <h1 class="hero-heading">Hi, I'm
+            <span class="hawkyy-wrap">
+              <svg class="scribble" viewBox="0 0 220 90" aria-hidden="true">
+                <path d="M20,45 C15,15 60,5 110,8 C170,11 205,25 200,45 C195,68 150,82 100,80 C45,78 25,72 20,45 Z" />
+              </svg>
+              <span class="accent-text glitch" data-text="Hawkyy">Hawkyy</span>
+            </span>
+          </h1>
+
+          <p class="hero-text">
+            I create posters, flyers, album covers, and conceptual artwork using Adobe
+            Photoshop — experimenting with typography, photo manipulation, and visual
+            storytelling.
+          </p>
+
+          <div class="cta-row">
+            <a href="./design_page/designs.html" class="btn btn-primary">View My Work</a>
+            <a href="./contact/contact.html" class="btn btn-ghost">Get In Touch</a>
+          </div>
+
+          <div class="social-icons">
+            <a href="https://www.instagram.com/getalifehawkyy/" aria-label="Instagram" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.behance.net/confusi7106" aria-label="Behance" target="_blank"><i class="fa-brands fa-behance"></i></a>
+            <a href="https://github.com/Gr0RiFull1fE" aria-label="GitHub" target="_blank"><i class="fa-brands fa-github"></i></a>
+            <a href="https://x.com/GroryHawkyy" aria-label="X" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="proof-card card-1"><span class="proof-tag">POSTER</span></div>
+          <div class="proof-card card-2"><span class="proof-tag">ALBUM COVER</span></div>
+          <div class="proof-card card-3"><span class="proof-tag">CONCEPT ART</span></div>
+
+          <svg class="sticker-badge" viewBox="0 0 160 160">
+            <defs> 
+              <path id="circlePath" d="M80,80 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0" />
+            </defs>
+            <circle cx="80" cy="80" r="74" class="sticker-ring" />
+            <circle cx="80" cy="80" r="56" class="sticker-fill" />
+            <text class="sticker-text">
+              <textPath href="#circlePath" startOffset="0%">
+                 VISUAL CHAOS • EXPERIMENTAL • COMPOSITION • DESIGN
+              </textPath>
+            </text>
+          </svg>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
