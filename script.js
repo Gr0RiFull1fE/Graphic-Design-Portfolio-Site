@@ -104,22 +104,19 @@ document.addEventListener('DOMContentLoaded', () => {
       CLICK SOUND
   ========================== */
 
-  document.addEventListener('click', (e) => {
+  const clickSound = new Audio('./sounds/click.mp3');
+clickSound.volume = 0.15;
 
-    const clickable = e.target.closest(
-      'a, button, .btn, .nav-link, .proof-card'
-    );
+document.addEventListener('click', (e) => {
 
-    if (clickable) {
+  const link = e.target.closest('a');
 
-      const clickSound = new Audio('./sounds/click.mp3');
-      clickSound.volume = 0.15;
+  if (!link) return;
 
-      clickSound.play().catch(() => {});
+  clickSound.currentTime = 0;
+  clickSound.play().catch(() => {});
 
-    }
-
-  });
+});  
     const designs = [
         // Posters
         {
@@ -277,7 +274,7 @@ document.addEventListener('DOMContentLoaded', () => {
           const card = document.createElement('div');
           card.className = 'design-card';
           card.innerHTML = `
-            <img src="${design.image}" alt="${design.alt}" class="design-image">
+            <img src="${design.image}" alt="${design.alt}" class="design-image" loading="lazy" decoding="async">
             <div class="design-overlay">
               <h3 class="design-title">${design.title}</h3>
               <p class="design-category">${design.category.replace('-', ' ')}</p>
